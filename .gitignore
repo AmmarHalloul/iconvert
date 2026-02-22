@@ -1,0 +1,7 @@
+bin/
+.clangd
+open_project.bat
+compile_flags.txt
+*.rdbg
+*.sublime-project
+*.sublime-workspace
